@@ -6,7 +6,7 @@ Microsoft is a prominent name in the IT World and can surely get you your dream 
 
 Certificationexam.us is one of the largest MB6-896 Dumps Questions selling website and have been in this business for a long time. With that being said we have a lot of experience at tackling Microsoft Certification Exam challenges. If you are truly want to achieve your Microsoft certification within meantime you can totally count on us. With the simple instructions, we give you will be able to become a specialist in no time. 
 
-![https://i.imgur.com/JrLwWhw.jpg](MB6-896 Braindumps)
+![MB6-896 Questions Answers Dumps](https://i.imgur.com/JrLwWhw.jpg)
 
 ### Solid MB6-896 Real Exam Dumps for Preparing the Distribution and Trade in Microsoft Dynamics 365 for Finance and Operations Certification Exam
 
